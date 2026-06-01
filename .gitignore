@@ -1,0 +1,6 @@
+*.csv
+.DS_Store
+__pycache__/
+eda_outputs/
+*.pyc
+.ipynb_checkpoints/
